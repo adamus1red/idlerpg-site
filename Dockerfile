@@ -1,4 +1,4 @@
-FROM php:8-apache@sha256:a0fb3e58b757c83e10508b9041d11706e398a19192f2d3c6b629e06eaa708c4b
+FROM php:8-apache@sha256:9f12be5c517bbb9c4ab731e114862e41e8f19da9b958763f2f3d9ab7210c0379
 
 LABEL maintainer="@adamus1red <noreply@example.com>" \
       org.label-schema.build-date="${BUILD_DATE}" \
